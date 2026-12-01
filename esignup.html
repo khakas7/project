@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout2</title>
+    <link href="bootstrap/css/bootstrap.css" rel="stylesheet">
+    <script src="bootstrap/js/bootstrap.js"></script>
+    <script src="js/api_users.js"></script>
+     <script>
+          function processSignup(){
+            const fname = document.getElementById('fname').value;
+            // window.alert(fname);
+
+            const form = document.getElementById('signupform');
+            const formdata = new FormData(form);
+            const data = Object.fromEntries(formdata.entries());
+            console.log(data);
+          }
+        </script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row bg-info text-white text-center">
+            <p>Environment Incident Management System</p>
+        </div>
+
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">EIMIS</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="elayout2.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="eincidents.html">Incidents</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="eireport.html">i-Report</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link" href="ereport.html">
+                                Report
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="econtact.html">contact Us</a>
+                        <li class="nav-item">
+                            <a class="nav-link" href="eimis_about.html">About Us</a>
+                        </li>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="esignup.html">Sign Up</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="esignin.html">Sign In</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        
+                        <!-- <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" /> -->
+                        <button class="btn btn-outline-success" type="submit">Dashboard</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+        <div class="row text-danger text-center">
+            <div class="col">
+                <u><i>
+                        <p>Instruction: Ensure you double-check your details before clicking submit!</p>
+                    </i></u>
+            </div>
+        </div>
+
+        <form onsubmit="createUsers(event)" method="post" id="signupform">
+            <div class="row mb-3">
+                <div class="col">
+                    <h3>Users Details</h3>
+
+                    <div class="row">
+                        <div class="col">
+                            <Label class="form-label">First Name:</Label>
+                            <input class="form-control" type="text" id="fname" placeholder="Baridukaka" name="fname">
+                        </div>
+
+                        <div class="col">
+                            <label class="form-label">Last Name</label>
+                            <input class="form-control" placeholder="Deekor" id="lname" name="lname" type="text">
+                        </div>
+
+                        <div class="col mb-3">
+                            <label class="form-label">Other Name</label>
+                            <input class="form-control" placeholder="khakas" id="oname" name="oname" type="text">
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col">
+                            <label class="form-label">Phone Number</label>
+                            <input class="form-control" id="phone" name="phone" type="text">
+                        </div>
+
+                        <div class="col mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input class="form-control" placeholder="jay@gmail.com" id="email"
+                                name="email" type="text">
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col mb-3">
+                            <label class="form-label">Date of Birth</label>
+                            <input class="form-control" id="dob" name="dob" type="date">
+                        </div>
+                    </div>
+
+
+                    <div class="mb-3">
+                        <label class="form-label d-block">Gender:</label>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" id="male" value="Male" name="gender" />
+                            <label class="form-check-label" for="male">Male</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" id="female" value="Female" name="gender" />
+                            <label class="form-check-label" for="female">Female</label>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col">
+                            <label class="form-label">Local Government Area</label>
+                            <select class="form-select" name="lga">
+                                <option>Gokana</option>
+                                <option>Khana</option>
+                                <option>Tai</option>
+                                <option>Eleme</option>
+                            </select>
+                        </div>
+                        <div class="col">
+                            <label class="form-label">Hometown</label>
+                            <input class="form-control" type="text" name="hometown">
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col mb-3">
+                            <label class="form-label">Address</label>
+                            <input class="form-control" placeholder="address" name="address" type="text">
+                        </div>
+                    </div>
+
+
+                    <div class="row">
+                        <div class="col">
+                            <label class="form-label">Username</label>
+                            <input class="form-control" placeholder="@khakas7" name="username" type="text">
+                        </div>
+
+                        <div class="col mb-3">
+                            <label class="form-label">Password</label>
+                            <input class="form-control" type="password" name="password">
+                        </div>
+
+                        <div class="col mb-3">
+                            <label class="form-label">Confirm Password</label>
+                            <input class="form-control" type="password" name="confirm_password">
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- <div class="col">
+                    <h3>Instruction:</h3>
+                    <p>Ensure you double-check your details before clicking submit!</p>
+                </div> -->
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Sign Up
+            </button>
+
+        </form>
+
+
+    </div>
+    </div>
+    <footer class="bg-dark align-items-center text-white">
+
+        <div class="row text-center mt-3">
+            <div class="col-12">
+                <strong>EIMIS</strong><BR>
+                <small>&copy; Khakas-2026. All Right Reserved </small>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

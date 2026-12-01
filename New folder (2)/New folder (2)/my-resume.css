@@ -1,0 +1,90 @@
+.insta-button {background-color: rgb(207, 64, 64);
+    display: inline-block;
+    box-shadow: none;
+    text-decoration: none;
+    outline: none;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 5px;
+    padding: 5px 15px;  
+}
+.insta-button:hover{
+    opacity: 0.8;
+    font-style:oblique;
+}
+.insta-button:active{
+    opacity: 0.4;
+}
+
+.fb-button {background-color: rgb(8, 8, 248);
+    display: inline-block;
+    box-shadow: none;
+    text-decoration: none;
+    outline: none;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 10px;
+    padding: 5px 20px;  
+    margin-top: none;
+}
+.fb-button:hover{
+    background-color: rgb(79, 79, 233);
+    font-style: italic;
+}
+.fb-button:active{
+    opacity: 0.4;
+}
+
+.twitter-button{background-color:none;
+    border-style: groove;
+    border-color: rgb(0,0, 0);
+    display: inline-block;
+    box-shadow: none;
+    text-decoration: none;
+    outline: none;
+    color: rgb(0, 0, 0);
+    font-family: 'Times New Roman', Times, serif;
+    border-radius:15px;
+    border-style:outset;
+    padding: 5px 15px;  
+    margin-top:none ;
+}
+.twitter-button:hover{
+    background-color: rgb(0,0,0);
+    color:white;
+}
+.twitter-button:active{
+    opacity:0.5;
+}
+
+#socialmedia ol {
+    list-style: none;
+}
+
+#socialmedia ol li{
+    display: inline-block;
+    margin-right: 5px;
+}
+
+body hr{
+    border-color:none;
+    background-color:rgb(95, 81, 2); 
+    height:1px;
+}
+
+p{
+    font-size: 20px;
+}
+
+#firstblock{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+    justify-content: space-between;
+}
+
+.personaldetails img{
+    display: flex;
+    border-radius: 4px;
+}

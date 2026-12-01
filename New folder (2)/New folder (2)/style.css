@@ -1,0 +1,21 @@
+body{background-color: peru;}
+p{
+    font-size: 28px;
+    color: azure;
+}
+
+#myid{
+    font-weight:777;
+    font-style: italic;
+    color: red;
+}
+
+.mystyle{
+    color:black;
+    font-size: 41;
+}
+
+#serialnumber{
+    font-style: italic;
+    color:blue;
+}

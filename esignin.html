@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout2</title>
+    <link href="bootstrap/css/bootstrap.css" rel="stylesheet">
+    <script src="bootstrap/js/bootstrap.js"></script>
+    <script src="js/api_users.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row bg-info text-white text-center">
+            <p>Environment Incident Management System</p>
+        </div>
+
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">EIMIS</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                       <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="elayout2.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="eincidents.html">Incidents</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="eireport.html">i-Report</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link" href="ereport.html">
+                                Report
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="econtact.html">contact Us</a>
+                        <li class="nav-item">
+                            <a class="nav-link" href="eimis_about.html">About Us</a>
+                        </li>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="esignup.html">Sign Up</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="esignin.html">Sign In</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <!-- <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" /> -->
+                        <button class="btn btn-outline-success" type="submit">Dashboard</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+        <div class="row mb-3">
+            <div class="col">
+                <h3>Users Login</h3>
+                <form onsubmit="login(event)" id="loginForm">
+                    <div class="row">
+                        <div class="col mb-3">
+                            <Label class="form-label">Username:</Label>
+                            <input class="form-control mb-3" type="text" placeholder="username" name="username">
+
+                            <label class="form-label">Password</label>
+                            <input class="form-control" name="password" type="password">
+                        </div>
+                    </div>
+                </form>
+
+            </div>
+
+            <div class="col mb-3">
+                <h2>Instruction</h2>
+                <p>Double check password as 3 unsuccessful attempts would get your account blocked.</p>
+            </div>
+
+            <div>
+                <button class="btn btn-info text-white">
+                    Sign in
+                </button>
+            </div>
+        </div>
+
+    </div>
+    </div>
+     <footer class="bg-dark align-items-center text-white">
+        <div class="row text-center ">
+            <div class="col-12">
+                <strong>EIMIS</strong><BR>
+                <small>&copy; Khakas-2026. All Right Reserved </small>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

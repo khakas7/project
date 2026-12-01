@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My web layout</title>
+        <link href="layoutstyle.css" rel="stylesheet"/>
+        
+        <link rel="shortcut icon" href="./images/hypreplogo.webp">
+        <!-- <script>
+            function getScore(exam, ca){
+                // let exam = 89;
+                // let ca = 32;
+                let total = exam+ca;
+                document.getElementById("resultdiv").innerHTML="Your total score:"+total;
+            }
+
+            function sumTotal(a, b){
+                let total = a+b;
+                return total;
+            }
+        </script> -->
+    </head>
+
+<body>
+    <div id="firstcontainer">
+        <div id="pageheader"> 
+            Environmental Incident management System
+        </div>
+
+        <!-- <div class="pagegreeting"><h2 id="greeting"></h2></div> -->
+        
+        <div id="pagebanner">
+            <img src="images/banner.jpg" alt="banner"/>
+        </div>
+
+
+        <!-- <script>
+            const Hour = new Date().getHours();
+            let greeting;
+            if(Hour<5){
+                greeting = "Good Night";
+            } else if (Hour< 12){
+                greeting = "Good Morning";
+            } else if (Hour<17){
+                greeting = "Good Afternoon";
+            } else if (Hour<21){
+                greeting = "good Evening";
+            }else{
+                greeting = Goodnight;
+            }
+            document.getElementById("greeting").textContent = greeting;
+        </script> -->
+
+        <div id="navbar">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="recent-incident.html">Recent Incident</a></li>
+                <li><a href="report-incident.html">Report Incident</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    <section class="firstpart">
+        <div id="pagebody">
+            <div class="bodypart">
+                <h3>Proctecting Our Environment, One Report at a Time</h3>
+                    <p>A digital platform designed to help communities report, monitor, 
+                        and tract environmental incidents, promoting faster response and a cleaner, 
+                        safer environment for everyone.
+                    </p>
+                    <p></p>
+
+                    <p>
+                        Every report contributes to a better undersanding of environmental challenges and helps 
+                        drive timely action.
+                    </p>
+                    <p></p>
+
+                <h3>Stats:</h3>
+                    <p><ul>
+                        <li><b>100+ Incident Reported</b></li>
+                         <li><b>70+ Inicidents Resolved</b></li>
+                         <li><b>20+ Communities Reached</b></li>
+                         <li><b>85% Response Rate</b></li>
+                    </ul></p>
+                    <p></p>
+                    <div id="resultdiv">Example of Environmental Risk</div>
+                    <button onclick="getScore(7, 3);">Get Score</button>
+                <script>
+                    // let a = 200;
+                    // let b = 100;
+                    // let mytotal = sumTotal(a,b);
+                    // document.write("My Total :"+mytotal);
+
+                    let exam = 1;
+                    let ca = 30;
+                    let total = exam + ca;
+                    if (total>40){
+                        document.write("<h1>Congrats! You passed</h1>")
+                        }
+                    else{
+                        document.write("<h1>FAILED!</h1>")
+                    }
+                    
+                    let hour = 18;
+                    if(hour>0&&hour<=11){
+                        document.write("<h1>Good morning!</h1>")
+                    }
+                    else if (hour>11 && hour <=16){
+                        document.write("<h1>Good Afternoon!</h1>")
+                    }
+                    else{
+                        document.write("<h1>Good Evening!</h1>")
+                    }
+                    // document.write(exam>ca);
+                    //document.write("My total score : "+total);
+                    //window.alert("Welcome to class");
+                //     document.getElementById("resultdiv").innerHTML="<h1> List Environmental Hazards </h1>"
+                // console.log("My first Message");
+
+                let count = 5
+                for(a=0; a<5; a++){
+                    document.write("My user ID is:" +a +"</br>");
+                }
+
+                // let c = 0;
+                // while(c<5){
+                //     document.write("My Whileloop ID is: "+c +"<br/>")
+                // }
+
+                let users = ["Sammy", "Dumbo", "Amadi", "Baribor"];
+                document.write("<h3>Welcome: "+users [2] +"</h3><br/>")
+
+                users [2] = "Barika";
+
+                let person = {"Fullname": "Vincent Glory", "Phone": 9018023802, "Email":"glorg.com"}
+                document.write("<h3>Fullname: "+person ['Fullname'] +"</h3><br/>")
+                 document.write("<h3>Fullname: "+person ["Phone"] +"</h3><br/>")
+                </script>
+
+                <!-- <script src="js/myscript.js"></script> -->
+            <!--<div class="recent-button">
+                <a href="recent-incident.html">
+                    Recent Incident
+                </a>
+            </div>
+
+            <div id="whatcanyoureport">
+                <h3 class="what-can-you-report">What Can You Report?</h3>
+                <ul>
+                    <li><p><b>Oil Spills</b></p></li>
+                    <p>Report oil spills and suspected petroleum contamination that amy threaten land, water, or surrounding communities.</p>
+                    <li><p><b>Water Pollution</b></p></li>
+                    <p>Report pollution affecting rivers, streams, wells, and other sources of water.</p>
+                    <li><p><b>Air Pollution</b></p></li>
+                    <p>Report unusual smoke, harmful emissions, gas releases, and other forms of air pollution.</p>
+                    <li><b>Illegal Dumping</b></li>
+                    <p>Help identify improper disposal of waste and materials that may harm the environment.</p>
+                    <li><b>Other Incidents</b></li>
+                    <p>Report environment concerns that do not fall under the listed categories.</p>
+                </ul>
+            </div>ff
+
+            <div class="report-button">
+                <a href="report-incident.html">Report Incident</a>
+            </div>-->
+        </div>   
+            
+            <div class="bodypart">
+                <img src="images/homepics.jpg" width="500" height="350"/>    
+            </div>
+        </div>
+    </section>
+
+        <div id="pagefooter"> 
+        All Right Reserverd 2026 Deekor
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout2</title>
+    <link href="bootstrap/css/bootstrap.css" rel="stylesheet">
+    <script src="bootstrap/js/bootstrap.js"></script>
+    <script src="js/jQuery.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row bg-info text-white text-center">
+            <p>Environment Incident Management System</p>
+        </div>
+
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">EIMIS</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="elayout2.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="eincidents.html">Incidents</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="eireport.html">i-Report</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link" href="ereport.html">
+                                Report
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="econtacts.html">contact Us</a>
+                        <li class="nav-item">
+                            <a class="nav-link" href="eimis_about.html">About Us</a>
+                        </li>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="esignup.html">Sign Up</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="esignin.html">Sign In</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <!-- <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" /> -->
+                        <button class="btn btn-outline-success" type="submit">Dashboard</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+        <div class="row text-center text-danger">
+            <div class="col mb-3 ">
+                <h2></h2>
+                <u>
+                    <p>Instruction: Ensure all your details and findings are real and accurate!</p>
+                </u>
+            </div>
+
+        </div>
+
+        <div class="row mb-3">
+
+            <h3>Report Incidence</h3>
+            <form>
+                <div class="col mb-3">
+                    <label class="form-label">Type/Title:</label>
+                    <select class="form-select" name="type-of-incidence">
+                        <option value="">Oil spillage</option>
+                        <option value="">Water Pollution</option>
+                        <option value="">Air Pollution</option>
+                        <option value="">Blocked Drainage</option>
+                    </select>
+                </div>
+
+
+                <div class="row">
+                    <div class="col mb-3">
+                        <Label class="form-label">Local Government Area:</Label>
+                        <select class="form-select" name="lga">
+                            <option value="">Select LGA</option>
+                            <option value="gokana">Gokana</option>
+                            <option value="khana">Khana</option>
+                            <option value="tai">Tai</option>
+                        </select>
+                    </div>
+
+                    <div class="col">
+                        <label class="form-label">Community:</label>
+                        <input class="form-control" name="community" type="text">
+                    </div>
+
+                </div>
+
+
+                <div class="row">
+                    <div class="col">
+                        <label class="form-label">Address of incident:</label>
+                        <input class="form-control" name="address" type="text">
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col">
+                        <label class="form-label">Date:</label>
+                        <input type="date" class="form-control" name="incidence-date">
+                    </div>
+                    <div class="col">
+                        <label class="form-label">Time:</label>
+                        <input type="time" class="form-control" name="time">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col">
+                        <label class="form-label">Discription:</label>
+                        <textarea class="form-control big-input" rows="3"></textarea>
+                    </div>
+                </div>
+
+        </div>
+        <!-- incidence image -->
+        <div class="row mb-3">
+            <div class="col">
+                <label class="form-label">Incidence Image</label>
+                <input type="file" class="form-control" name="incidence-image">
+            </div>
+            <div class="col">
+                <label class="form-label">Incidence Image</label>
+                <input type="file" class="form-control" name="incidence-image">
+            </div>
+            <div class="col">
+                <label class="form-label">Incidence Image</label>
+                <input type="file" class="form-control" name="incidence-image">
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <div class="col">
+                <label class="form-label"> Impacts of the incident:</label>
+                <textarea class="form-control big-input" rows="3"></textarea>
+            </div>
+        </div>
+
+        <div class="row mb-3">
+            <div class="col">
+                <input type="checkbox" id="declaration">
+                <label class="form-labe"><strong>Declaration:</strong> I declare that all the inofrmations and details
+                    presented above are correct and not fabricated to gain attention.</label>
+            </div>
+        </div>
+
+        </form>
+        <div>
+            <button class="btn btn-info text-white mb-3">
+                Sign in
+            </button>
+        </div>
+    </div>
+    </div>
+    <footer class="bg-dark align-items-center text-white">
+        <div class="row text-center ">
+            <div class="col-12">
+                <strong>EIMIS</strong><BR>
+                <small>&copy; Khakas-2026. All Right Reserved </small>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

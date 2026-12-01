@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>My Site Layout</title>
+  <link rel="stylesheet" href="bootstrap/css/bootstrap.css" />
+  <script src="js/jQuery.js"></script>
+  <script src="bootstrap/js/bootstrap.js"></script>
+  <script src="js/api_users.js"></script>
+  <script>
+    function processSignup() {
+      const fname = document.getElementById('fname').value;
+      // window.alert(fname);
+
+      const form = document.getElementById('signupform');
+      const formdata = new FormData(form);
+      const data = Object.fromEntries(formdata.entries());
+      console.log(data);
+    }
+  </script>
+</head>
+
+<body>
+  <div class="container">
+    <div class="row bg-info text-white text-center">
+      <p>Environment Incident Management System</p>
+    </div>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">EIMIS</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="elayout2.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="eincidents.html">Incidents</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="eireport.html">i-Report</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link" href="ereport.html">
+                Report
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="econtacts.html">contact Us</a>
+            <li class="nav-item">
+              <a class="nav-link" href="eimis_about.html">About Us</a>
+            </li>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="esignup.html">Sign Up</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="esignin.html">Sign In</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <!-- <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" /> -->
+            <button class="btn btn-outline-success" type="submit">Dashboard</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <!--slider ends here category begins here-->
+
+    <div class="container py-5">
+      <p class="eyebrow text-uppercase small fw-semibold mb-2">
+        Ogoni Land Rivers state.
+      </p>
+      <h1 class="display-5 fw-bold mb-3">
+        See it. Report it. Tract it until it its fixed.
+      </h1>
+      <p class="lead mb-4">
+        Oil Spills, gas flaring, contaminated water and waste dumping. Every
+        report is public and closed until it is fixed.
+      </p>
+      <a href="incidenceform.html" class="btn btn-success btn-lg me-2">Report an incident</a>
+      <a href="manageincidence.html" class="btn btn-outline-success btn-lg me-2">Browse Report</a>
+      <a href="manageusers.html" class="btn btn-outline-success btn-lg me-2">Manage Users</a>
+    </div>
+
+    <div class="container stats">
+      <div class="row g-3">
+        <div class="col-3">
+          <div class="card card-body">
+            <p class="small text-muted mb-1">Reports Received</p>
+            <p class="fs-3 fw-bold mb-0" id="countTotal">5</p>
+          </div>
+        </div>
+        <div class="col-3">
+          <div class="card card-body">
+            <p class="small text-muted mb-1">New</p>
+            <p class="fs-3 fw-bold mb-0" id="countNew">2</p>
+          </div>
+        </div>
+        <div class="col-3">
+          <div class="card card-body">
+            <p class="small text-muted mb-1">Under review</p>
+            <p class="fs-3 fw-bold mb-0" id="countReview">1</p>
+          </div>
+        </div>
+        <div class="col-3">
+          <div class="card card-body">
+            <p class="small text-muted mb-1">Resolved</p>
+            <p class="fs-3 fw-bold mb-0" id="countResolved">2</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--Body section-->
+
+    <div class="row">
+      <div class="col">
+        <div class="card">
+          <div class="card-header bg-primary text-white"> All Incident</div>
+
+          <div class="card-body">
+            <h3>Incidence</h3>
+
+
+          </div>
+        </div>
+
+
+      </div>
+
+
+
+    </div>
+
+    <!--Footer section-->
+    <footer class="bg-dark text-white text-center">
+
+      <p>Environmental Incidence Management System</p>
+      <p>All Right Reserved !&copy; 2026 Bytestreem</p>
+    </footer>
+
+
+
+  </div>
+
+</body>
+
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EIMIS Signup</title>
+    <link href="bootstrap/css/bootstrap.css" rel="stylesheet">
+    <script src="bootstrap/js/bootstrap.js"></script>
+    <script src="js/api_users.js"></script>
+    <!-- <script>
+        function processSignup(){
+            const fname = document.getElementById('fname').value;
+            const lname = document.querySelector('input[name="lname"]').value;
+            
+            window.alert(lname);
+        }
+    </script> -->
+</head>
+
+<body>
+    <div class="container">
+        <div class="row bg-info text-white text-center">
+            <p>Environment Incident Management System</p>
+        </div>
+
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">EIMIS</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="elayout2.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="eincidents.html">Incidents</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="eireport.html">i-Report</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link" href="ereport.html">
+                                Report
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="econtact.html">contact Us</a>
+                        <li class="nav-item">
+                            <a class="nav-link" href="eimis_about.html">About Us</a>
+                        </li>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="esignup.html">Sign Up</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="esignin.html">Sign In</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        
+                        <!-- <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" /> -->
+                        <button class="btn btn-outline-success" type="submit">Dashboard</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+        <div class="row bg-primary">
+                User Management
+        </div>
+        <div class="row">
+            <div class="col">
+                <h3>User List</h3>
+                <table class="table table-hover">
+                    <thead>
+                        <tr>
+                            <td>SN</td>
+                            <td>Fullname</td>
+                            <td>Address</td>
+                            <td>Phone</td>
+                            <td>Email</td>
+                            <td>Gender</td>
+                            <td>Role</td>
+                            <td>Action</td>
+                        </tr>
+                    </thead>
+                    <tbody id="tbllist">
+                        <tr>
+                            <td>1</td>
+                            <td>Dumadi kpakol</td>
+                            <td>57 stadium road</td>
+                            <td>09073452345</td>
+                            <td>dumadi@gmail.com</td>
+                            <td>female</td>
+                            <td>Report</td>
+                            <td><button class="btn btn-danger">Delete</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+       
+
+    </div>
+    </div>
+    <footer class="bg-dark align-items-center text-white">
+
+        <div class="row text-center mt-3">
+            <div class="col-12">
+                <strong>EIMIS</strong><BR>
+                <small>&copy; Khakas-2026. All Right Reserved </small>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+<script>
+    getUsers();
+</script>
+
+</html>

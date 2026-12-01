@@ -1,0 +1,38 @@
+h1{
+    background-color: green;
+    color: white;
+    padding: 5px;
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.pageheader{
+    text-align: center;
+}
+
+hr{
+    border: none;
+    background-color: green;
+    height: 1px;
+}
+
+h4{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:17;
+}
+
+label{
+    display: inline-block;
+    color: rgb(40, 54, 73);
+}
+
+input{
+    padding: 5px;
+    border: 1px solid rgb(2, 73, 17);
+    border-radius: 4px;
+}
+
+input:focus {
+    outline: none;
+    
+}

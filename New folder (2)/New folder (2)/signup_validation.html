@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout2</title>
+    <link href="bootstrap/css/bootstrap.css" rel="stylesheet">
+    <script src="bootstrap/js/bootstrap.js"></script>
+    <script src="js/jQuery.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row bg-info text-white text-center">
+            <p>Environment Incident Management System</p>
+        </div>
+
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">EIMIS</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="layout2.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Incidence</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">i-Report</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">contact Us</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" target="_blank">
+                                Report
+                            </a>
+                            <!-- <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul> -->
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="signup.html">Sign Up</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="signin.html">Sign In</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <!-- <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" /> -->
+                        <button class="btn btn-outline-success" type="submit">Dashboard</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+
+        <div class="row text-danger text-center">
+            <div class="col">
+                <u><i>
+                        <p>Instruction: Ensure you double-check your details before clicking submit!</p>
+                    </i></u>
+            </div>
+        </div>
+
+        <form id="signupForm" action="" method="post">
+            <div class="row mb-3">
+                <div class="col">
+                    <h3>Users Details</h3>
+
+                    <div class="row">
+                        <div class="col">
+                            <Label class="form-label">First Name:</Label>
+                            <input class="form-control" type="text" id="fname" placeholder="Baridukaka" name="fname">
+                        </div>
+
+                        <div class="col">
+                            <label class="form-label">Last Name</label>
+                            <input class="form-control" placeholder="Deekor" id="lname" name="lname" type="text">
+                        </div>
+
+                        <div class="col mb-3">
+                            <label class="form-label">Other Name</label>
+                            <input class="form-control" placeholder="khakas" id="oname" name="oname" type="text">
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col">
+                            <label class="form-label">Phone Number</label>
+                            <input class="form-control" id="phonenumber" name="phonenumber" type="text">
+                        </div>
+
+                        <div class="col mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input class="form-control" placeholder="jay@gmail.com" id="emailaddress"
+                                name="emailaddress" type="text">
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col mb-3">
+                            <label class="form-label">Date of Birth</label>
+                            <input class="form-control" id="dob" name="dob" type="date">
+                        </div>
+                    </div>
+
+
+                    <div class="mb-3">
+                        <label class="form-label d-block">Gender:</label>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" id="male" name="gender" />
+                            <label class="form-check-label" for="male">Male</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" id="female" name="gender" />
+                            <label class="form-check-label" for="female">Female</label>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col">
+                            <label class="form-label">Local Government Area</label>
+                            <select class="form-select" id="lga" name="lga">
+                                <option>Gokana</option>
+                                <option>Khana</option>
+                                <option>Tai</option>
+                                <option>Eleme</option>
+                            </select>
+                        </div>
+                        <div class="col">
+                            <label class="form-label">Hometown</label>
+                            <input class="form-control" type="text" id="hometown" name="hometown">
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col mb-3">
+                            <label class="form-label">Address</label>
+                            <input class="form-control" placeholder="address" id="address" name="address" type="text">
+                        </div>
+                    </div>
+
+
+                    <div class="row">
+                        <div class="col">
+                            <label class="form-label">Username</label>
+                            <input class="form-control" placeholder="@khakas7" id="username" name="username" type="text">
+                        </div>
+
+                        <div class="col mb-3">
+                            <label class="form-label">Password</label>
+                            <input class="form-control" type="password" id="password" name="password">
+                        </div>
+
+                        <div class="col mb-3">
+                            <label class="form-label">Confirm Password</label>
+                            <input class="form-control" type="password" id="confirmPassword" name="confirmPassword">
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- <div class="col">
+                    <h3>Instruction:</h3>
+                    <p>Ensure you double-check your details before clicking submit!</p>
+                </div> -->
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+                Sign Up
+            </button>
+            <p id="formMessage" class="mt-3" role="alert" aria-live="polite"></p>
+
+        </form>
+
+
+    </div>
+    </div>
+    <footer class="bg-dark align-items-center text-white">
+
+        <div class="row text-center mt-3">
+            <div class="col-12">
+                <strong>EIMIS</strong><BR>
+                <small>&copy; Khakas-2026. All Right Reserved </small>
+            </div>
+        </div>
+    </footer>
+   
+   
+   <!-- <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const form = document.getElementById("signupForm");
+            const message = document.getElementById("formMessage");
+
+            form.addEventListener("submit", function (event) {
+                event.preventDefault(); // Validate before any form submission
+
+                const fname = document.getElementById("fname").value.trim();
+                const lname = document.getElementById("lname").value.trim();
+                const phone = document.getElementById("phonenumber").value.trim();
+                const email = document.getElementById("emailaddress").value.trim();
+                const dob = document.getElementById("dob").value;
+                const gender = document.querySelector('input[name="gender"]:checked');
+                const lga = document.getElementById("lga").value;
+                const hometown = document.getElementById("hometown").value.trim();
+                const address = document.getElementById("address").value.trim();
+                const username = document.getElementById("username").value.trim();
+                const password = document.getElementById("password").value;
+                const confirmPassword = document.getElementById("confirmPassword").value;
+
+                function showError(text) {
+                    message.textContent = text;
+                    message.className = "mt-3 text-danger";
+                }
+
+                if (!fname) return showError("Please enter your first name.");
+                if (!lname) return showError("Please enter your last name.");
+
+                const digits = phone.replace(/\D/g, "");
+                if (!/^\+?[0-9\s()-]+$/.test(phone) || digits.length < 10 || digits.length > 15) {
+                    return showError("Please enter a valid phone number (10–15 digits).");
+                }
+
+                if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                   return showError("Please enter a valid email address.");
+                }
+
+                if (!dob) return showError("Please select your date of birth.");
+                const birthDate = new Date(dob + "T00:00:00");
+                const today = new Date();
+                today.setHours(0, 0, 0, 0);
+                if (Number.isNaN(birthDate.getTime()) || birthDate > today) {
+                    return showError("Date of birth cannot be in the future.");
+                }
+
+                if (!gender) return showError("Please select your gender.");
+                if (!lga) return showError("Please select your Local Government Area.");
+                if (!hometown) return showError("Please enter your hometown.");
+                if (!address) return showError("Please enter your address.");
+                if (username.length < 3) return showError("Username must contain at least 3 characters.");
+                if (password.length < 8) return showError("Password must contain at least 8 characters.");
+                if (password !== confirmPassword) return showError("Passwords do not match.");
+
+                message.textContent = "All fields are valid. Form validation successful!";
+                message.className = "mt-3 text-success";
+                alert("Registration form validated successfully.");
+            });
+        });
+    </script> -->
+</body>
+
+</html>

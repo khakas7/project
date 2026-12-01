@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Full stack Dev. Application Form</title>
+	<style>
+		.logo img {
+			height: 56px;
+			width: 56px;
+		}
+	</style>
+</head>
+<link rel="stylesheet" href="bootstrap/css/bootstrap.css">
+
+<!--
+<nav class="navbar-ligght bg-primary">
+	<div class="container-fluid" class="d-block align-text-top d-flex align-items-center">
+		<a href="#" class="navbar-brand text-white">
+			<img src="images/hypreplogo.webp" alt="logo" width="100px" height="100"></a>
+			<div>
+				<h4>FULL STACK DEVELOPMENT</h4>
+			<h5>Application Form</h5>
+			<p>Fill the below form correctly to get started.</p>
+			</div>
+	</div>
+</nav> -->
+<header class="form-header">
+	<div class="row g-2 bg-primary w-100 d-flex align-items-center">
+		<div class="col-3 text-md-end ">
+			<img src="images/hypreplogo.webp" alt="logo" class="rounded w-50">
+		</div>
+		<div class="col-9 text-md-start text-white">
+			<strong>
+				<h4>FULL STACK DEVELOPMENT</h4>
+				<p>Application Form<br>
+			</strong>
+			<i>Fill the form below correctly to get started.</i></p>
+		</div>
+	</div>
+</header>
+
+<body>
+	<div class="container py-4">
+		<div class="row justify-content-center">
+			<div class="col-12 col-lg-11">
+
+				<div class="card shadow-sm mb-4">
+					<div class="card-header">
+						<h5 class="mb-0">1. Personal Information</h5>
+					</div>
+					<div class="card-body">
+
+						<div class="mb-3">
+							<label class="form-label">Fullname:</label>
+							<div class="row g-2">
+								<div class="col-12 col-md-4">
+									<input type="text" class="form-control" placeholder="First name" />
+								</div>
+								<div class="col-12 col-md-4">
+									<input type="text" class="form-control" placeholder="Middle name" />
+								</div>
+								<div class="col-12 col-md-4">
+									<input type="text" class="form-control" placeholder="Last name" />
+								</div>
+							</div>
+						</div>
+
+						<div class="mb-3">
+							<label class="form-label">Date of Birth:</label>
+							<input type="date" name="dob" class="form-control" max="2008-10-01" />
+						</div>
+
+						<div class="mb-3">
+							<label class="form-label d-block">Gender:</label>
+							<div class="form-check form-check-inline">
+								<input class="form-check-input" type="radio" id="male" name="gender" />
+								<label class="form-check-label" for="male">Male</label>
+							</div>
+							<div class="form-check form-check-inline">
+								<input class="form-check-input" type="radio" id="female" name="gender" />
+								<label class="form-check-label" for="female">Female</label>
+							</div>
+							<div class="form-check form-check-inline">
+								<input class="form-check-input" type="radio" id="trans" name="gender" />
+								<label class="form-check-label" for="trans">Transgender</label>
+							</div>
+						</div>
+
+						<div class="row g-3 mb-3">
+							<div class="col-12 col-md-6">
+								<label class="form-label">Phone Number:</label>
+								<input type="tel" class="form-control" placeholder="e.g 7048247873" />
+							</div>
+							<div class="col-12 col-md-6">
+								<label class="form-label">Email Address:</label>
+								<input type="email" class="form-control" placeholder="john@gmail.com" />
+							</div>
+						</div>
+
+						<label for="state">Nationality:</label>
+						<select name="country" id="country" class="form-select" required>
+							<option value="">Select country</option>
+							<option value="Nigeria">Nigeria</option>
+						</select><br />
+						<p></p>
+
+						<div class="row g-2">
+							<div class="col-4">
+								<label for="state">State of Origin:</label>
+								<select name="state" id="state" class="form-select" required>
+									<option value="">Select your state</option>
+									<option value="rivers">Rivers</option>
+									<option value="bayelsa">Bayelsa</option>
+									<option value="akwa Ibom">Akwa Ibom</option>
+									<option value="delta">Delta</option>
+									<option value="cross">Cross Rivers</option>
+								</select>
+							</div>
+
+							<div class="col-4">
+								<label for="lga">Select LGA:</label>
+								<select id="lga" class="form-select" disabled>
+									<option value="">Select your LGA</option>
+								</select>
+							</div>
+
+							<div class="col-4">
+								<label for="hometown" class="form-label">Home Town:</label>
+								<select id="hometown" class="form-select" disabled>
+									<option value="">Select hometown</option>
+								</select>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<p></p>
+
+				<hr />
+				<script>
+					const locations = {
+						rivers: {
+							"Khana": [
+								"Bori",
+								"Wiiyaakara",
+								"Kaani",
+								"Bane",
+								"Sogho",
+							],
+							"Gokana": [
+								"Bodo",
+								"Barako",
+								"Kpor",
+								"Nweol",
+							],
+							"Tai": [
+								"Kpite",
+								"Ban-Ogoi",
+								"Norwa",
+							],
+						},
+						delta: {
+							"hjisdjh": [
+								"djdibi",
+								"njodvaakara",
+								"Kaani",
+								"Buhoude",
+								"Sogho",
+							],
+							"odfoiw": [
+								"Bodo",
+								"djcijako",
+								"Kpor",
+								"jsdnoeol",
+							],
+							"jiwofo": [
+								"diuhdite",
+								"Ban-Ogoi",
+								"huohdowa",
+							]
+						}
+					};
+
+					const state = document.getElementById('state');
+					const lga = document.getElementById('lga')
+					const hometown = document.getElementById('hometown')
+					state.addEventListener("change", function () {
+
+						// Clear previous options
+						lga.innerHTML = '<option value="">Select LGA</option>';
+						hometown.innerHTML = '<option value="">Select Hometown</option>';
+
+						hometown.disabled = true;
+
+						const selectedState = locations[this.value];
+
+						if (selectedState) {
+
+							lga.disabled = false;
+
+							Object.keys(selectedState).forEach(function (lgaName) {
+
+								const option = document.createElement("option");
+
+								option.value = lgaName;
+								option.textContent = lgaName;
+
+								lga.appendChild(option);
+
+							});
+
+						} else {
+
+							lga.disabled = true;
+
+						}
+
+					});
+
+
+					lga.addEventListener("change", function () {
+
+						hometown.innerHTML = '<option value="">Select Hometown</option>';
+
+						const selectedState = locations[state.value];
+						const selectedLga = selectedState[this.value];
+
+						if (selectedLga) {
+
+							hometown.disabled = false;
+
+							selectedLga.forEach(function (town) {
+
+								const option = document.createElement("option");
+
+								option.value = town;
+								option.textContent = town;
+
+								hometown.appendChild(option);
+
+							});
+
+						} else {
+
+							hometown.disabled = true;
+
+						}
+
+					});
+				</script>
+
+				<div class="card shadow-sm mb-4">
+					<div class="card-header">
+						<h5 class="mb-0">2. Educational Information</h5>
+					</div>
+					<div class="card-body">
+						<div class="mb-3">
+							<label class="form-label d-block">Highest Qualification</label>
+							<div class="form-check">
+								<input class="form-check-input" type="radio" id="masters" name="degree" />
+								<label class="form-check-label" for="masters">Masters</label>
+							</div>
+							<div class="form-check">
+								<input class="form-check-input" type="radio" id="bsc" name="degree" />
+								<label class="form-check-label" for="bsc">BSc</label>
+							</div>
+							<div class="form-check">
+								<input class="form-check-input" type="radio" id="hnd" name="degree" />
+								<label class="form-check-label" for="hnd">HND</label>
+							</div>
+							<div class="form-check mb-2">
+								<input class="form-check-input" type="radio" id="nd" name="degree" />
+								<label class="form-check-label" for="nd">ND</label>
+							</div>
+							<label class="form-label">Others:</label>
+							<input name="degree-other" type="text" class="form-control" placeholder="Specify degree" />
+						</div>
+
+						<div class="row g-3 mb-3">
+							<div class="col-12 col-md-6">
+								<label class="form-label">Institution Attended:</label>
+								<input type="text" class="form-control" />
+							</div>
+							<div class="col-12 col-md-6">
+								<label class="form-label">Course/Programme:</label>
+								<input type="text" class="form-control" />
+							</div>
+							<div class="col-12 col-md-6">
+								<label class="form-label">Graduation Year:</label>
+								<input type="number" class="form-control" />
+							</div>
+							<div class="col-12 col-md-6">
+								<label class="form-label">Upload Certificate:</label>
+								<input type="file" class="form-control" id="degree" name="certificate" />
+							</div>
+						</div>
+					</div>
+				</div>
+
+				
+				<div class="card shadow-sm mb-4">
+					<div class="card-header">
+						<h5 class="mb-0">3. Application Information</h5>
+					</div>
+					<div class="card-body">
+						<div class="mb-3">
+							<label class="form-label">Programme Applied for:</label>
+							<select name="course" id="programme" class="form-select" required>
+								<option value="">Select package</option>
+								<option value="package">Frontend</option>
+								<option value="package">Backend</option>
+								<option value="Package">Fullstack</option>
+							</select>
+						</div>
+						<div class="mb-3">
+							<label class="form-label">Previous Experience:</label>
+							<textarea class="form-control big-input" rows="3"></textarea>
+						</div>
+						<div class="mb-3">
+							<label class="form-label">Skills:</label>
+							<input type="text" class="form-control" />
+						</div>
+						<div class="mb-3">
+							<label class="form-label">How did you hear about this programme?</label>
+							<textarea class="form-control" rows="3"></textarea>
+						</div>
+					</div>
+				</div>
+
+				
+				<div class="card shadow-sm mb-4">
+					<div class="card-header">
+						<h5 class="mb-0">4. Next of Kin</h5>
+					</div>
+					<div class="card-body">
+						<div class="mb-3">
+							<label class="form-label">Full Name:</label>
+							<div class="row g-2">
+								<div class="col-12 col-md-4">
+									<input type="text" class="form-control" placeholder="First name" />
+								</div>
+								<div class="col-12 col-md-4">
+									<input type="text" class="form-control" placeholder="Middle name" />
+								</div>
+								<div class="col-12 col-md-4">
+									<input type="text" class="form-control" placeholder="Last name" />
+								</div>
+							</div>
+						</div>
+						<div class="row g-3">
+							<div class="col-12 col-md-6">
+								<label class="form-label">Relationship:</label>
+								<input type="text" class="form-control" />
+							</div>
+							<div class="col-12 col-md-6">
+								<label class="form-label">Phone Number:</label>
+								<input type="tel" class="form-control" placeholder="7048247873" />
+							</div>
+							<div class="col-12">
+								<label class="form-label">Address:</label>
+								<input type="text" class="form-control" />
+							</div>
+						</div>
+					</div>
+				</div>
+
+				
+				<div class="card shadow-sm mb-4">
+					<div class="card-header">
+						<h5 class="mb-0">5. Login Details</h5>
+					</div>
+					<div class="card-body">
+						<div class="row g-3">
+							<div class="col-12 col-md-4">
+								<label class="form-label">Username:</label>
+								<input type="text" class="form-control" placeholder="e.g @paago" />
+							</div>
+							<div class="col-12 col-md-4">
+								<label class="form-label">Password:</label>
+								<input type="password" class="form-control" />
+							</div>
+							<div class="col-12 col-md-4">
+								<label class="form-label">Confirm Password:</label>
+								<input type="password" class="form-control" />
+							</div>
+						</div>
+					</div>
+				</div>
+
+				
+				<div class="card shadow-sm mb-4">
+					<div class="card-header">
+						<h5 class="mb-0">6. Documents</h5>
+					</div>
+					<div class="card-body">
+						<div class="mb-3">
+							<label class="form-label">Passport Photograph:</label>
+							<input type="file" class="form-control" id="passport" name="passport" />
+						</div>
+						<div class="mb-3">
+							<label class="form-label">NIN or Voters Card:</label>
+							<input type="file" class="form-control" id="nin-or-vc" name="nin or vc" />
+						</div>
+						<div class="mb-3">
+							<label class="form-label">Local Government Identification Letter:</label>
+							<input type="file" class="form-control" id="lga-letter" name="LGA letter" />
+						</div>
+						<div class="mb-0">
+							<label class="form-label">Birth Certificate:</label>
+							<input type="file" class="form-control" id="birth-certificate" name="birth certificate" />
+						</div>
+					</div>
+				</div>
+
+				
+				<div class="card shadow-sm mb-4">
+					<div class="card-header">
+						<h5 class="mb-0">7. Declaration</h5>
+					</div>
+					<div class="card-body">
+						<div class="form-check">
+							<input class="form-check-input" type="checkbox" id="declare" />
+							<label class="form-check-label" for="declare">
+								I confirm that the information provided is accurate.
+							</label>
+						</div>
+					</div>
+				</div>
+
+
+				<button class="btn btn-primary text-white"><a href="submit.html" target="_blank"
+						style="text-decoration: none; color: white;">SUBMIT</a></button>
+				<p></p>
+			</div>
+		</div>
+	</div>
+</body>
+
+<footer class="site-footer py-4 mt-auto bg-primary text-white">
+	<div class="container text-center text-md-start">
+		<div class="row gy-2 align-items-center">
+			<div class="col-12 col-md-6">
+				<strong>FULL STACK DEVELOPMENT</strong><br>
+				<p>Created by Deekor Baridukaka</p>
+			</div>
+			
+			<div class="col-12 col-md-6 text-md-end">
+				&copy; All rights reserved.
+			</div>
+		</div>
+	</div>
+</footer>
+
+</html>
